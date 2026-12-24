@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <rect width="256" height="256" fill="#f7f7fa"/>
+  <path d="M128 228 C128 228 58 158 58 104 A70 70 0 1 1 198 104 C198 158 128 228 128 228 Z" fill="#6959cd"/>
+  <circle cx="128" cy="104" r="44" fill="#ffffff"/>
+  <g fill="none" stroke="#6959cd" stroke-width="5">
+    <circle cx="128" cy="104" r="40"/>
+    <ellipse cx="128" cy="104" rx="19" ry="40"/>
+    <path d="M90 88 Q128 102 166 88"/>
+    <path d="M90 120 Q128 106 166 120"/>
+  </g>
+  <polyline points="52,116 108,116 120,94 134,138 144,116 204,116" fill="none" stroke="#00c853" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
