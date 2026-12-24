@@ -2,8 +2,8 @@
 #!desc=长按节点运行：纯净度/危险度/本地入口落地IP/AI解锁/网络雷达。脚本远程加载，自动更新
 #!author=噜噜大王
 #!homepage=https://github.com/374063922-star/pipi
-#!icon=https://raw.githubusercontent.com/374063922-star/pipi/main/ip-quality-icon.svg
+#!icon=https://muse.ai/files/1386531521217279/1782477202850109/exwrsbi842134oi8ux6bogkw/ip-quality-icon.png
 #!date=2026-12-24
 
 [Script]
-generic then script("https://raw.githubusercontent.com/374063922-star/pipi/main/ip-purity.js") with tag="IP质量信息",timeout=60,img_url="https://raw.githubusercontent.com/374063922-star/pipi/main/ip-quality-icon.svg"
+generic then script("https://raw.githubusercontent.com/374063922-star/pipi/main/ip-purity.js") with tag="IP质量信息",timeout=60,img_url="https://muse.ai/files/1386531521217279/1782477202850109/exwrsbi842134oi8ux6bogkw/ip-quality-icon.png"
